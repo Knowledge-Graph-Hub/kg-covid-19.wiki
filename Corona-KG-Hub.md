@@ -16,7 +16,7 @@ Space to link names to contact information
 - loading into KGX and output a knowledge graph
 
 **To add an ingest for a new source:**
-- Add a block of yaml containing the url of the file you need to download for the source in [incoming.yaml](https://github.com/kg-emerging-viruses/kg-emerging-viruses/blob/master/incoming.yaml) like so:
+- Add a block of yaml containing the url of the file you need to download for the source (and optionally a brief description) in [incoming.yaml](https://github.com/kg-emerging-viruses/kg-emerging-viruses/blob/master/incoming.yaml) like so:
 
 ```yaml
     {
