@@ -5,7 +5,7 @@
 ## Projects
 - [[Corona KG Hub]]  
 - [[Virus Phylogeny Similarity]]   
-- [[<<project 3>>]]   
+- [[Project 3]]   
 
 ## Resources   
 - [[Data Sources]]  
