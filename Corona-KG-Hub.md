@@ -21,5 +21,5 @@
 ```
 
 - Add a new sub-directory in [kg_emerging_viruses/transform](https://github.com/kg-emerging-viruses/kg-emerging-viruses/tree/master/kg_emerging_viruses)
-- In this sub-directory, write a script that ingests the file you added above in the yaml, and outputs data for nodes and edges in either tsv or json format, formatted as described [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md)
+- In this sub-directory, write a script that ingests the file you added above in the yaml, and outputs data into `data/transformed/[source name]` for all nodes and edges, in either tsv or json format, formatted as described [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md)
 
