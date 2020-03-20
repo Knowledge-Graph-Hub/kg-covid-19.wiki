@@ -4,7 +4,7 @@
 **Strategy is:**
 - download data from source
 - transform it into a form that [KGX](https://github.com/NCATS-Tangerine/kgx) can ingest
-- loading into KGX and output a knowledge graph
+- load into KGX and output a knowledge graph
 
 **To add an ingest for a new source:**
 - Add a block of yaml containing the url of the file you need to download for the source (and optionally a brief description) in [incoming.yaml](https://github.com/kg-emerging-viruses/kg-emerging-viruses/blob/master/incoming.yaml) like so:
