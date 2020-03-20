@@ -1,5 +1,5 @@
 ***
-## Getting Involved
+## Project Information
 ***
 
 **Contacts:**   
