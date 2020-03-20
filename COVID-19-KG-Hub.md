@@ -16,6 +16,6 @@
     },
 ```
 
-- Add a new sub-directory in [kg_emerging_viruses/transform](https://github.com/kg-emerging-viruses/kg-emerging-viruses/tree/master/kg_emerging_viruses)
+- Add a new sub-directory in [kg_emerging_viruses/transform](https://github.com/kg-emerging-viruses/kg-emerging-viruses/tree/master/kg_emerging_viruses) with a unique name for your source
 - In this sub-directory, write a script that ingests the file you added above in the yaml, which will be in `data/raw/[file name without path]` and outputs data into `data/transformed/[source name]` for all nodes and edges, in either tsv or json format, formatted as described [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md)
 - In `run.py`, add a call to your script within the `transform` method (https://github.com/kg-emerging-viruses/kg-emerging-viruses/blob/12cdd505c4afe63f2c9daf2a3b6de104e1f8dc59/run.py#L55), so that your ingest runs when the user calls `run.py transform`
