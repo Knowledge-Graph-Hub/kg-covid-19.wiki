@@ -2,7 +2,7 @@
 ## Relevant Emerging Viruses Data
 ***
 
-Project information coming soon!
+This page features datasets and knowledge sources related to this project.
 
 <br>
 
