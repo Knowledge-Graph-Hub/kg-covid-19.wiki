@@ -11,7 +11,7 @@
 
 ```yaml
 -
-  # brief comment about this source, a `url:` (and optionally a `local_name:` to avoid name collisions
+  # brief comment about this source, a url: (and optionally a local_name:, to avoid name collisions)
   url: http://curefordisease.org/some_data.txt
 ```
 
