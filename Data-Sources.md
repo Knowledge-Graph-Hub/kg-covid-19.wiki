@@ -2,7 +2,7 @@
 ## Relevant Emerging Viruses Data
 ***
 
-This page features datasets and knowledge sources related to this project.
+This page features datasets and knowledge sources related to this project. 
 
 <br>
 
@@ -25,9 +25,19 @@ This page features datasets and knowledge sources related to this project.
 <br>
 
 
-### Data Source 2
-**Resource URL:**  [url]()  
-**Description:** Brief description of data source  
+### Crowdsourced COVID-19 and SARS-COV-2 data
+**Resource URL:**  [url](http://bit.ly/COVID-19-data)  
+**Description:** COVID-19/SARS-COV-2 data, started at LBL
+
+
+***
+
+<br>
+
+
+### Another crowdsourced list of COVID-19 and SARS-COV-2 data
+**Resource URL:**  [url](https://docs.google.com/spreadsheets/d/1FFyRhI5TeUb-B4t50HRZYF_XngRt_mfAIz82UQ3geFk/edit#gid=0)  
+**Description:** Crowdsourced data  
 
 
 ***
