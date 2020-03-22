@@ -7,13 +7,12 @@
 - load into KGX and output a knowledge graph
 
 **To add an ingest for a new source:**
-- Add a block of yaml containing the url of the file you need to download for the source (and optionally a brief description) in [incoming.yaml](https://github.com/kg-emerging-viruses/kg-emerging-viruses/blob/master/incoming.yaml) like so:
+- Add a block of yaml containing the url of the file you need to download for the source (and optionally a brief description) in [download.yaml](https://github.com/kg-emerging-viruses/kg-emerging-viruses/blob/master/download.yaml) like so:
 
 ```yaml
-    {
-        # brief comment about this source
-        url: http://curefordisease.org/some_data.txt
-    },
+-
+  # brief comment about this source, a `url:` (and optionally a `local_name:` to avoid name collisions
+  url: http://curefordisease.org/some_data.txt
 ```
 
 - Add a new sub-directory in [kg_emerging_viruses/transform](https://github.com/kg-emerging-viruses/kg-emerging-viruses/tree/master/kg_emerging_viruses) with a unique name for your source
