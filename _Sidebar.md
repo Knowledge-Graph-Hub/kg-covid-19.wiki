@@ -3,7 +3,7 @@
 - [[How to Help]]   
 
 ## Projects
-- [[COVID-19 KG Hub]]  
+- [[KG-COVID-19]]  
 - [[Virus Phylogeny Similarity]]   
 
 ## Resources   
