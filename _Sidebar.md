@@ -4,7 +4,6 @@
 
 ## Projects
 - [[KG-COVID-19]]  
-- [[Virus Phylogeny Similarity]]   
 
 ## Resources   
 - [[Data Sources]]  
