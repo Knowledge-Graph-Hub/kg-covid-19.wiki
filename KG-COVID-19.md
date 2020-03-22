@@ -17,4 +17,4 @@
 
 - Add a new sub-directory in [kg_emerging_viruses/transform](https://github.com/Knowledge-Graph-Hub/kg-covid-19//tree/master/kg_emerging_viruses) with a unique name for your source
 - In this sub-directory, write a script that ingests the file you added above in the yaml, which will be in `data/raw/[file name without path]` and outputs data into `data/transformed/[source name]` for all nodes and edges, in either tsv or json format, formatted as described [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md)
-- In `run.py`, add a call to your script within the `transform` method (https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/run.py), so that your ingest runs when the user calls `run.py transform`
+- In `run.py`, add a call to your script within the [`transform` method](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/run.py), so that your ingest runs when the user calls `run.py transform`
