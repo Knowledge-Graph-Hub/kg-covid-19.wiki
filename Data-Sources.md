@@ -8,7 +8,8 @@ This page features datasets and knowledge sources related to this project.
 
 ### Table of Contents  
 * [awesome-coronavirus](#awesome-coronavirus)   
-* [Data Source 2](#data-source-2)   
+* [Crowdsourced COVID-19 and SARS-COV-2 data](# Crowdsourced COVID-19 and SARS-COV-2 data)   
+* [Another crowdsourced list of COVID-19 and SARS-COV-2 data](# Another crowdsourced list of COVID-19 and SARS-COV-2 data)
 
 ***
 
