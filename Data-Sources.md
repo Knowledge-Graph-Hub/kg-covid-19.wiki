@@ -7,7 +7,7 @@ This page features datasets and knowledge sources related to this project.
 <br>
 
 ### Table of Contents  
-* [Data Source 1](#data-source-1)   
+* [awesome-coronavirus](#awesome-coronavirus)   
 * [Data Source 2](#data-source-2)   
 
 ***
@@ -15,9 +15,9 @@ This page features datasets and knowledge sources related to this project.
 <br>
 
 
-### Data Source 1
-**Resource URL:**  [url]()  
-**Description:** Brief description of data source  
+### awesome-coronavirus
+**Resource URL:**  **[`awesome-coronavirus`](https://github.com/soroushchehresa/awesome-coronavirus)**   
+**Description:** A GitHub repository listing news, articles, blog posts as well as data sources and analysis tools.
 
 
 ***
