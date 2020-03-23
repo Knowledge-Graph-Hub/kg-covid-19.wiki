@@ -1,5 +1,5 @@
 ***
-## Getting Involved
+## How to help
 ***
 
 Issue tracker is [here](https://github.com/kg-emerging-viruses/kg-emerging-viruses/issues)
