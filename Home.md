@@ -1,6 +1,6 @@
 ## Knowledge Graph Hub concept
 
-A Knowledge Graph Hub (KG Hub) is software to download and transform data to a central location for building knowledge graphs (KGs) from different combination of data sources. The workflow is:
+A Knowledge Graph Hub (KG Hub) is software to download and transform data to a central location for building knowledge graphs (KGs) from different combination of data sources, in an automated, `YAML`-driven way. The workflow is:
 - download data
 - transform data for each data source into two files (`edges.tsv` and `nodes.tsv`) as specified [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md)
 - load the data using [KGX](https://github.com/NCATS-Tangerine/kgx/) to produce a knowledge graph
