@@ -7,5 +7,3 @@
 
 ## Resources   
 - [[Data Sources]]  
-- [[Publications]]  
-- [[Similar Work]]  
