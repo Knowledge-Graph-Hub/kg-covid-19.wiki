@@ -1,6 +1,4 @@
 ## Project Wiki
 - [[Home]] 
-- [[How to Help]]   
-
-## Projects
 - [[KG-COVID-19]]  
+- [[How to Help]]   
