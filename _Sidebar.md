@@ -1,4 +1,4 @@
 ## Project Wiki
 - [[Home]] 
 - [[How to help]]  
-   - [[Write a PR to ingest more data]]   
+ - [[Write a new ingest]]   
