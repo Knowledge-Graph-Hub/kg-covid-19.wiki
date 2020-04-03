@@ -22,4 +22,4 @@ The [KG-Covid-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
 - [Here's](https://github.com/Knowledge-Graph-Hub/kg-covid-19) the github repo for this project
 
 **Contributing:**
-- [Here's](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/KG-COVID-19) a more detailed description, and instructions on how to help
+- [Here's](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/How-to-help) a more detailed description, and instructions on how to help
