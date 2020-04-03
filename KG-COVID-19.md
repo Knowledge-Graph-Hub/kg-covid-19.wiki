@@ -1,11 +1,3 @@
-**Description:**  
-[kg-covid-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) is software to ingest data relevant to COVID-19/SARS-COV-2 and output a knowledge graph that can be used for machine learning or others uses to produce actionable knowledge. 
-
-**Strategy is:**
-- download data from source
-- transform it into a form that [KGX](https://github.com/NCATS-Tangerine/kgx) can ingest
-- load into KGX and output a knowledge graph
-
 **To add an ingest for a new source:**
 - Read [these](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/CONTRIBUTING.md) instructions about how to make a pull request in github. Fork the code and set up your development environment. 
 - Add a block of yaml containing the url of the file you need to download for the source (and optionally a brief description) in [download.yaml](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/download.yaml) like so - each item will be downloaded when the `run.py download` command is executed:
