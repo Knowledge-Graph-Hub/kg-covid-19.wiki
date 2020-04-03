@@ -6,9 +6,10 @@ cd kg-covid-19
 virtualenv venv # optional
 python setup.py install
 python run.py download
-python run.py transform # currently several hours
-python run.py load # also several hours
+python run.py transform
+python run.py load
 ```
+Add any issues and questions [here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/issues/new/choose).
 
 ## Write code to ingest data
 
