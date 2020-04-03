@@ -31,4 +31,4 @@
     - files used
     - release version that you are ingesting
     - documentation on which fields are relevant and how they map to node and edge properties
-- In `[kg_covid_19/transform.py`, add a key/value pair to `DATA_SOURCES`. The key should be the `[source name]` above, and the value should be the name of the class above. Also add an import statement for the class.
+- In [`kg_covid_19/transform.py`](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/kg_covid_19/transform.py), add a key/value pair to `DATA_SOURCES`. The key should be the `[source name]` above, and the value should be the name of the class above. Also add an import statement for the class.
