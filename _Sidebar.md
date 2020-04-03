@@ -1,4 +1,4 @@
 ## Project Wiki
 - [[Home]] 
-- [[KG-COVID-19]]  
-- [[How to Help]]   
+- [[How to help]]  
+   - [[Write a PR to ingest more data]]   
