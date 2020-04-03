@@ -7,7 +7,10 @@ A Knowledge Graph Hub (KG Hub) is software to download and transform data to a c
 
 ## KG-COVID-19 project
 
-The KG-Covid-19 project aims to be a first pass at building such a KG Hub. Output is a Knowledge Graph Hub that downloads and transforms COVID-19/SARS-COV-2 and related data and emits a knowledge graph that can be loaded into KGX and used for ML and other downstream uses. 
+The [KG-Covid-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project is the first such KG Hub. Output is a Knowledge Graph Hub that downloads and transforms COVID-19/SARS-COV-2 and related data and emits a knowledge graph that can be loaded into KGX and used for machine learning or others uses, to produce actionable knowledge. 
 
-- [Here's](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/KG-COVID-19) a more detailed description, and instructions on how to help
+**The code:**
 - [Here's](https://github.com/Knowledge-Graph-Hub/kg-covid-19) the github repo for this project
+
+**Contributing:**
+- [Here's](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/KG-COVID-19) a more detailed description, and instructions on how to help
