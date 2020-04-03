@@ -29,7 +29,7 @@ You'll need to write out a `nodes.tsv` file describing each entity you are inges
 
 `id` should be a CURIE that uses one of [these](https://biolink.github.io/biolink-model/#identifiers). They are enumerated [here](https://biolink.github.io/biolink-model/context.jsonld). For genes, a Uniprot ID is preferred, if available.
 
-`category` should be a [Biolink category](https://biolink.github.io/biolink-model/docs/category.html) in CURIE format, for example [biolink:Gene]
+`category` should be a [Biolink category](https://biolink.github.io/biolink-model/docs/category.html) in CURIE format, for example `biolink:Gene`
 
 `edges.tsv` should have at least these columns:
 
