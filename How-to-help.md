@@ -19,6 +19,24 @@ Most urgent need is for code to ingest data from new sources.
 
 An issue tracker with a list of new data sources is [here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/labels/new%20data%20source).
 
+**Look at the data file(s), and plan how you are going to write out data to nodes and edges:**
+
+You'll need to write out a `nodes.tsv` file describing each entity you are ingesting, and an `edges.tsv` describing the relationships between entities, as described [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md). 
+
+`nodes.tsv` should have at least these columns (you can add more columns if you like):
+
+`id  name    category`
+
+`id` should be a CURIE that uses one of [these](https://biolink.github.io/biolink-model/#identifiers). They are enumerated [here](https://biolink.github.io/biolink-model/context.jsonld). For genes, a Uniprot ID is preferred, if available.
+
+`category` should be a [Biolink category](https://biolink.github.io/biolink-model/docs/category.html) in CURIE format, for example [biolink:Gene]
+
+`edges.tsv` should have at least these columns:
+
+`subject edge_label  object   relation`
+
+`subject` and `object` should be CURIEs that uses one of [these](https://biolink.github.io/biolink-model/#identifiers). `edge_label` should describe the relationship. `relation` should be a term from the [relation ontology](https://www.ebi.ac.uk/ols/ontologies/ro).
+
 **Read how to make a PR, and fork the repo:**
 
 - Read [these](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/CONTRIBUTING.md) instructions about how to make a pull request in github. Fork the code and set up your development environment. 
