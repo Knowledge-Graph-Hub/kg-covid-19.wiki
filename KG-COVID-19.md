@@ -7,12 +7,20 @@
 - load into KGX and output a knowledge graph
 
 **To add an ingest for a new source:**
-- Add a block of yaml containing the url of the file you need to download for the source (and optionally a brief description) in [download.yaml](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/download.yaml) like so:
+- Add a block of yaml containing the url of the file you need to download for the source (and optionally a brief description) in [download.yaml](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/download.yaml) like so - each item will be downloaded when the `run.py download` command is executed:
 
 ```yaml
+#
+# brief comment about this source, one or more blocks with a url: (and optionally a local_name:, to avoid name collisions)
+#
 -
-  # brief comment about this source, a url: (and optionally a local_name:, to avoid name collisions)
+  # first file
   url: http://curefordisease.org/some_data.txt
+  local_name: some_data.txt
+-
+  # second file
+  url: http://curefordisease.org/some_more_data.txt
+  local_name: some_more_data.txt
 ```
 
 - Add a new sub-directory in [kg_emerging_viruses/transform_utils](https://github.com/Knowledge-Graph-Hub/kg-covid-19/tree/master/kg_emerging_viruses/transform_utils) with a unique name for your source. If the data come from a scientific paper, consider prepending the pubmed ID to the name of the source (e.g. `pmid28355270_hcov229e_a549_cells`)
