@@ -4,6 +4,3 @@
 
 ## Projects
 - [[KG-COVID-19]]  
-
-## Resources   
-- [[Data Sources]]  
