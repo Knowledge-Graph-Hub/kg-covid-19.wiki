@@ -1,3 +1,17 @@
+## Download and use the code
+
+```
+git clone https://github.com/Knowledge-Graph-Hub/kg-covid-19
+cd kg-covid-19
+virtualenv venv # optional
+python setup.py install
+python run.py download
+python run.py transform # currently several hours
+python run.py load # also several hours
+```
+
+## Write code to ingest data
+
 Most urgent need is for code to ingest data from new sources. 
 
 An issue tracker with a list of new data sources is [here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/labels/new%20data%20source).
