@@ -35,7 +35,7 @@ You'll need to write out a `nodes.tsv` file describing each entity you are inges
 
 `subject edge_label  object   relation`
 
-`subject` and `object` should be CURIEs that uses one of [these](https://biolink.github.io/biolink-model/#identifiers). `edge_label` should be a CURIE for the [biolink edge_label](https://biolink.github.io/biolink-model/docs/edge_label) that describes the relationship. `relation` should be a CURIE for the term from the [relation ontology](https://www.ebi.ac.uk/ols/ontologies/ro).
+`subject` and `object` should be `id`s that are present in the `nodes.tsv` file (again, as CURIEs that uses one of [these](https://biolink.github.io/biolink-model/#identifiers)). `edge_label` should be a CURIE for the [biolink edge_label](https://biolink.github.io/biolink-model/docs/edge_label) that describes the relationship. `relation` should be a CURIE for the term from the [relation ontology](https://www.ebi.ac.uk/ols/ontologies/ro).
 
 **Read how to make a PR, and fork the repo:**
 
