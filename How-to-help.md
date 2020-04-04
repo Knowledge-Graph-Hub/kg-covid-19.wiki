@@ -72,7 +72,7 @@ You'll need to write out a `nodes.tsv` file describing each entity you are inges
 - In [`merge.yaml`](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/merge.yaml), add a block for your new source, something like: 
 
 ```yaml
-   NEW_SOURCE_NAME:
+   SOURCE_NAME:
       type: tsv
       filename:
          - data/transformed/[source_name]/nodes.tsv
