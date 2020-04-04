@@ -70,11 +70,14 @@ You'll need to write out a `nodes.tsv` file describing each entity you are inges
     - documentation on which fields are relevant and how they map to node and edge properties
 - In [`kg_covid_19/transform.py`](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/kg_covid_19/transform.py), add a key/value pair to `DATA_SOURCES`. The key should be the `[source name]` above, and the value should be the name of the class above. Also add an import statement for the class.
 - In [`merge.yaml`](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/merge.yaml), add a block for your new source, something like: 
+
+```yaml
    NEW_SOURCE_NAME:
       type: tsv
       filename:
          - data/transformed/[source_name]/nodes.tsv
          - data/transformed/[source_name]/edges.tsv
+```
 
 **Submit your PR on github, and link the github issue for the data source you ingested**
 
