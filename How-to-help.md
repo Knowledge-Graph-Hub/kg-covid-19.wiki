@@ -81,3 +81,4 @@ You'll need to write out a `nodes.tsv` file describing each entity you are inges
 
 **Submit your PR on github, and link the github issue for the data source you ingested**
 
+Might want to run `pylint` and `mypy` and fix any issues before submitting your PR.
