@@ -1,0 +1,1 @@
+To help come up with a generic specification for ingests, it'd be helpful to have a mapping from each column in `nodes.tsv` and `edges.tsv` to a column in an ingested file
