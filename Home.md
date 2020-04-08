@@ -16,6 +16,7 @@ The [KG-Covid-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
 * [Deepak Unni](https://github.com/deepakunni3)
 * [Peter Robinson](https://github.com/pnrobinson)
 * [Marcin Joachimiak](https://github.com/realmarcin)
+* [Chris Mungall](https://github.com/cmungall)
 * [Tiffany Callahan](https://github.com/callahantiff)
 * [Luca Cappelletti](https://github.com/LucaCappelletti94)
 * [Vida Ravanmehr](https://github.com/vidarmehr)
