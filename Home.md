@@ -4,6 +4,7 @@ A Knowledge Graph Hub (KG Hub) is software to download and transform data to a c
 - download data
 - transform data for each data source into two files (`edges.tsv` and `nodes.tsv`) as specified [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md)
 - load the data using [KGX](https://github.com/NCATS-Tangerine/kgx/) to produce a knowledge graph
+
 To facilitate interoperability of datasets, [biolink](https://biolink.github.io/biolink-model/) categories are added to nodes and [biolink](https://biolink.github.io/biolink-model/) associations are added to edges during ingestion. 
 
 ## KG-COVID-19 project
