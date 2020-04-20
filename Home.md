@@ -11,6 +11,8 @@ To facilitate interoperability of datasets, [biolink](https://biolink.github.io/
 
 The [KG-Covid-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project is the first such KG Hub. Output is a Knowledge Graph Hub that downloads and transforms COVID-19/SARS-COV-2 and related data and emits a knowledge graph that can be loaded into KGX and used for machine learning or others uses, to produce actionable knowledge. 
 
+**Download graph:**
+
 A preliminary release of the entire graph in TSV format is [here](https://idg.berkeleybop.io/kg_covid_19.tar). See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md) for a description of the KGX TSV format.
 
 **People:**
