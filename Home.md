@@ -21,6 +21,11 @@ A preliminary release of the entire graph in TSV format is [here](https://idg.be
 
 ![Summary of data ingested (as of Apr 2020)](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/documentation/kg-covid-19%20data%20summary.pptx.png?raw=true)
 
+**A few organizing principles:**
+- UniprotKB IDs are used for genes and proteins when possible
+- Less is more: for each ingest, only the subset of data that is most relevant to the KG-Hub in question (here KG-COVID-19) is ingested
+- We avoid ingesting data from a source that isn't authoritative for the data in question (e.g. do not ingest protein interaction data from a drug database)
+
 **People:**
 * [Justin Reese](https://github.com/justaddcoffee)
 * [Deepak Unni](https://github.com/deepakunni3)
