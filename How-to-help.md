@@ -3,7 +3,7 @@
 ```
 git clone https://github.com/Knowledge-Graph-Hub/kg-covid-19
 cd kg-covid-19
-virtualenv venv # optional
+python3 -m venv venv # optional
 python setup.py install
 python run.py download
 python run.py transform
