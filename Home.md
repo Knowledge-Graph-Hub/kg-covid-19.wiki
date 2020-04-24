@@ -15,6 +15,8 @@ The [KG-Covid-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
 
 A preliminary release of the entire graph in TSV format is [here](https://idg.berkeleybop.io/kg_covid_19.tar). See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md) for a description of the KGX TSV format.
 
+(To be moved to http://kg-hub.berkeleybop.io/)
+
 **Summary of data (Apr 2020):**
 
 ![Summary of data ingested (as of Apr 2020)](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/documentation/kg-covid-19%20data%20summary.pptx.png?raw=true)
