@@ -13,9 +13,10 @@ The [KG-Covid-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
 
 **Download knowledge graph:**
 
-[RDF (ntriples format)](http://kg-hub-public-data.s3.amazonaws.com/kg-covid-19.nt)
+[RDF](http://kg-hub-public-data.s3.amazonaws.com/kg-covid-19.nt)
 
-[TSV format](http://kg-hub-public-data.s3.amazonaws.com/kg-covid-19.tar.gz). 
+[TSV](http://kg-hub-public-data.s3.amazonaws.com/kg-covid-19.tar.gz)
+
 See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md) for a description of the KGX TSV format.
 
 **Summary of data (Apr 2020):**
