@@ -13,8 +13,6 @@ The [KG-Covid-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
 
 **Download knowledge graph:**
 
-A preliminary release of the entire graph:
-
 [RDF (ntriples format)](http://kg-hub-public-data.s3.amazonaws.com/kg-covid-19.nt)
 
 [TSV format](http://kg-hub-public-data.s3.amazonaws.com/kg-covid-19.tar.gz). 
