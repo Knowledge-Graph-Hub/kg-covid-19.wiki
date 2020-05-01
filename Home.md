@@ -24,8 +24,9 @@ See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.m
 
 **A few organizing principles:**
 - UniprotKB IDs are used for genes and proteins when possible
-- Less is more: for each ingest, only the subset of data that is most relevant to the KG-Hub in question (here KG-COVID-19) is ingested
+- Less is more: for each data source, we ingest only the subset of data that is most relevant to the KG-Hub in question (here KG-COVID-19)
 - We avoid ingesting data from a source that isn't authoritative for the data in question (e.g. do not ingest protein interaction data from a drug database)
+- Each ingest should make an effort to add provenance data by adding a `provided_by` column in each edge TSV file, populated with the source of each datum
 
 **People:**
 * [Justin Reese](https://github.com/justaddcoffee)
