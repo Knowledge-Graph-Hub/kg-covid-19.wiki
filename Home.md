@@ -42,7 +42,9 @@ See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.m
 * [Vida Ravanmehr](https://github.com/vidarmehr)
 
 **The code:**
-- [Here's](https://github.com/Knowledge-Graph-Hub/kg-covid-19) the github repo for this project
+- [Here](https://github.com/Knowledge-Graph-Hub/kg-covid-19) is the github repo for this project
+
+- [Here](https://github.com/monarch-initiative/N2V) is the github repo for N2V, an implementation of node2vec and other related graph learning methods.
 
 **Contributing:**
 - [Here's](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/How-to-help) a more detailed description, and instructions on how to help
