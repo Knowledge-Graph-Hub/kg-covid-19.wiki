@@ -45,7 +45,7 @@ See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.m
 **The code:**
 - [Here](https://github.com/Knowledge-Graph-Hub/kg-covid-19) is the github repo for this project.
 
-- [Here](https://github.com/monarch-initiative/N2V) is the github repo for N2V, an implementation of node2vec and other related graph learning methods.
+- [Here](https://github.com/monarch-initiative/embiggen) is the github repo for Embiggen, an implementation of node2vec and other methods to generate embeddings and apply machine learning to graphs.
 
 **Contributing:**
 - [Here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/How-to-help) is a more detailed description, and instructions on how to help.
