@@ -37,8 +37,8 @@ A detailed summary of data in kg-covid-19 is [here](http://kg-hub.berkeleybop.io
 **People:**
 * [Justin Reese](https://github.com/justaddcoffee)
 * [Deepak Unni](https://github.com/deepakunni3)
-* [Peter Robinson](https://github.com/pnrobinson)
 * [Marcin Joachimiak](https://github.com/realmarcin)
+* [Peter Robinson](https://github.com/pnrobinson)
 * [Chris Mungall](https://github.com/cmungall)
 * [Tiffany Callahan](https://github.com/callahantiff)
 * [Luca Cappelletti](https://github.com/LucaCappelletti94)
