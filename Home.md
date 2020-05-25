@@ -25,7 +25,7 @@ See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.m
 
 ![Summary of data ingested (as of Apr 2020)](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/documentation/kg-covid-19%20data%20summary.pptx.png?raw=true)
 
-A detailed summary of data in kg-covid-19, broken down by biolink categories, is [here](http://kg-hub.berkeleybop.io/merged_graph_stats.yaml).
+A detailed summary of data in kg-covid-19 is [here](http://kg-hub.berkeleybop.io/merged_graph_stats.yaml), with contents of the knowledge graph broken down by biolink categories and biolink associations for nodes and edges, respectively.
 
 **A few organizing principles:**
 - UniprotKB IDs are used for genes and proteins when possible
