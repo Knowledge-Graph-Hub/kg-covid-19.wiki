@@ -85,4 +85,4 @@ Might want to run `pylint` and `mypy` and fix any issues before submitting your 
 
 ## Develop jupyter notebooks to show how to use kg-covid-19
 
-To be developed. Please contact [me](justaddcoffee@gmail.com] if you'd like to help
+To be developed. Please contact [Justin](justaddcoffee@gmail.com) or anyone on the development team if you'd like to help!
