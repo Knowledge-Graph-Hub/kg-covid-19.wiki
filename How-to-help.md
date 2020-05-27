@@ -7,7 +7,7 @@ python3 -m venv venv # optional
 python setup.py install
 python run.py download
 python run.py transform
-python run.py load
+python run.py merge
 ```
 Add any issues and questions [here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/issues/new/choose).
 
