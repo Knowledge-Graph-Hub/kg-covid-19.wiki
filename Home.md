@@ -49,5 +49,18 @@ A detailed summary of data in kg-covid-19 is [here](http://kg-hub.berkeleybop.io
 
 - [Here](https://github.com/monarch-initiative/embiggen) is the github repo for Embiggen, an implementation of node2vec and other methods to generate embeddings and apply machine learning to graphs.
 
+**Installation:**
+
+    git clone https://github.com/Knowledge-Graph-Hub/kg-covid-19
+    cd kg-covid-19
+    pip install .
+    pip install -r requirements.txt
+
+**Running the code:**
+
+    python run.py download
+    python run.py transform
+    python run.py merge
+
 **Contributing:**
 - [Here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/How-to-help) is a more detailed description, and instructions on how to help.
