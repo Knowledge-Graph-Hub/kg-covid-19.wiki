@@ -27,6 +27,8 @@ See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.m
 
 A detailed summary of data in kg-covid-19 is [here](http://kg-hub.berkeleybop.io/merged_graph_stats.yaml), with contents of the knowledge graph broken down by biolink categories and biolink associations for nodes and edges, respectively.
 
+We gratefully acknowledge the [Elsevier Coronavirus Information Center](https://www.elsevier.com/connect/coronavirus-information-center) for sharing their coronavirus pathway data, and also acknowledge and thank all COVID-19 data providers for making their data available. 
+
 **A few organizing principles:**
 - UniprotKB IDs are used for genes and proteins when possible
 - For drug/compound IDs, these IDs are preferred, in descending order of preference: CHEBI > CHEMBL > DRUGBANK > PUBCHEM
