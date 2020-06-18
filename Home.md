@@ -64,5 +64,12 @@ We gratefully acknowledge the [Elsevier Coronavirus Information Center](https://
     python run.py transform
     python run.py merge
 
+**Querying the graph:**
+
+A SPARQL endpoint for the complete, merged graph with all available source data is [here](http://kg-hub-rdf.berkeleybop.io/blazegraph/#query). Consider using https://yasgui.triply.cc/ for querying. Here are
+some example queries: 
+https://github.com/Knowledge-Graph-Hub/kg-covid-19/tree/master/queries/sparql
+
+
 **Contributing:**
 - [Here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/How-to-help) is a more detailed description, and instructions on how to help.
