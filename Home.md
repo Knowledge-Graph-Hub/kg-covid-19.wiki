@@ -25,30 +25,32 @@ See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.m
 
 ![Summary of data ingested (as of Apr 2020)](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/documentation/kg-covid-19%20data%20summary.pptx.png?raw=true)
 
-As of June 19, 2020, the graph contains the following data:
+As of July 6, 2020, the graph contains the following data:
 
 ```
   count_by_category:
-    biolink:AnatomicalEntity: 4656
+    biolink:OntologyClass: 80005
+    biolink:Publication: 52105
+    biolink:Drug: 32204
     biolink:BiologicalProcess: 30702
-    biolink:CellularComponent: 4454
-    biolink:ChemicalSubstance: 22958
-    biolink:Disease: 289
-    biolink:Drug: 32208
-    biolink:Gene: 20464
+    biolink:ChemicalSubstance: 29858
+    biolink:Protein: 21070
+    biolink:Gene: 19240
     biolink:MolecularActivity: 12202
-    biolink:MolecularEntity: 1
-    biolink:NamedThing: 227
-    biolink:OntologyClass: 150348
-    biolink:OrganismalEntity: 6
-    biolink:Protein: 20738
-    biolink:Publication: 52097
-    biolink:RNA: 7
-    external: 87
-    gene_ontology: 1
     human_phenotype: 10384
+    biolink:AnatomicalEntity: 4656
+    biolink:CellularComponent: 4454
+    unknown: 4340
+    biolink:Disease: 289
+    biolink:NamedThing: 227
+    external: 87
+    biolink:Assay: 48
     sequence: 46
-    unknown: 1021
+    biolink:RNA: 7
+    biolink:OrganismalEntity: 6
+    biolink:MolecularEntity: 1
+    gene_ontology: 1
+
 ```
 
 A detailed summary of data in kg-covid-19 is [here](http://kg-hub.berkeleybop.io/merged_graph_stats.yaml), with contents of the knowledge graph broken down by biolink categories and biolink associations for nodes and edges, respectively.
