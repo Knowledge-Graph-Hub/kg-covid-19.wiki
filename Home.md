@@ -23,7 +23,9 @@ See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.m
 
 **Summary of data (Apr 2020):**
 
-![Summary of data ingested (as of Apr 2020)](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/documentation/kg-covid-19%20data%20summary.pptx.png?raw=true)
+A detailed, up-to-date summary of data in kg-covid-19 is [here](http://kg-hub.berkeleybop.io/merged_graph_stats.yaml), with contents of the knowledge graph broken down by biolink categories and biolink associations for nodes and edges, respectively.
+
+![A schematic summary of data ingested (as of Apr 2020) is here:](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/documentation/kg-covid-19%20data%20summary.pptx.png?raw=true)
 
 As of July 6, 2020, the graph contains the following data:
 
@@ -52,8 +54,6 @@ As of July 6, 2020, the graph contains the following data:
     gene_ontology: 1
 
 ```
-
-A detailed summary of data in kg-covid-19 is [here](http://kg-hub.berkeleybop.io/merged_graph_stats.yaml), with contents of the knowledge graph broken down by biolink categories and biolink associations for nodes and edges, respectively.
 
 We gratefully acknowledge the [Elsevier Coronavirus Information Center](https://www.elsevier.com/connect/coronavirus-information-center) for sharing their coronavirus pathway data, and also acknowledge and thank all COVID-19 data providers for making their data available. 
 
