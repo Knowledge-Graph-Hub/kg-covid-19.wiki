@@ -21,7 +21,7 @@ A merged knowledge graph comprised of data from all available transforms is here
 
 See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md) for a description of the KGX TSV format.
 
-**Summary of data (Apr 2020):**
+**Summary of data:**
 
 A detailed, up-to-date summary of data in kg-covid-19 is [here](http://kg-hub.berkeleybop.io/merged_graph_stats.yaml), with contents of the knowledge graph broken down by biolink categories and biolink associations for nodes and edges, respectively.
 
