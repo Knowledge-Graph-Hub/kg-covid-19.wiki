@@ -1,14 +1,20 @@
 ## Download and use the code
 
-```
+```sh
 git clone https://github.com/Knowledge-Graph-Hub/kg-covid-19
 cd kg-covid-19
 python3 -m venv venv # optional
+pip install -r requirements.txt
 python setup.py install
+```
+
+To run the pipeline,
+```sh
 python run.py download
 python run.py transform
 python run.py merge
 ```
+
 Add any issues and questions [here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/issues/new/choose).
 
 ## Write code to ingest data
