@@ -17,6 +17,9 @@ The [KG-COVID-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
 - [Here](https://github.com/monarch-initiative/embiggen) is the GitHub repo for Embiggen, an implementation of node2vec and other methods to generate embeddings and apply machine learning to graphs.
 - [Here](https://github.com/NCATS-Tangerine/kgx/) is the GitHub repo for KGX, a knowledge graph exchange tool for working with graphs
 
+### Prerequisites
+- Java/JDK is required in order for the transform step to work properly. See [here](https://docs.oracle.com/en/java/javase/15/install/overview-jdk-installation.html#GUID-8677A77F-231A-40F7-98B9-1FD0B48C346A) for instructions on installing. 
+
 ### Installation
 
 ```sh
