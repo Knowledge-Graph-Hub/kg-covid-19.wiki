@@ -5,7 +5,14 @@ Prebuilt versions of the KG-COVID-19 knowledge graph build from all available da
 - [KGX TSV](http://kg-hub.berkeleybop.io/kg-covid-19/current/kg-covid-19.tar.gz)
   - See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md) for a description of the KGX TSV format
 
-Previous build are available for download [here](https://kg-hub.berkeleybop.io/kg-covid-19/)
+Previous builds are available for download [here](https://kg-hub.berkeleybop.io/kg-covid-19/). Each build contains the following data:
+- `raw`: the data ingested for this build
+- `transformed`: the transformed data from each source
+- `stats`: detailed statistics about the contents of the KG
+- `Jenkinsfile`: the exact commands used to generate the KG
+- `kg-covid-19.nt.gz`: an RDF/Ntriples version of the KG
+- `kg-covid-19.tar.gz`: a KGX TSV version of the KG
+- `kg-covid-19.jnl.gz`: the Blazegraph journal file (for loading an endpoint)
 
 ## Knowledge Graph Hub concept
 
