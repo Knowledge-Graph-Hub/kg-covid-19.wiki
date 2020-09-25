@@ -1,3 +1,12 @@
+## Download the Knowledge Graph
+
+Prebuilt versions of the KG-COVID-19 knowledge graph build from all available data are available in the following serialization formats:
+- [RDF N-Triples](http://kg-hub.berkeleybop.io/kg-covid-19/current/kg-covid-19.nt.gz)
+- [KGX TSV](http://kg-hub.berkeleybop.io/kg-covid-19/current/kg-covid-19.tar.gz)
+  - See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md) for a description of the KGX TSV format
+
+Previous build are available for download [here](https://kg-hub.berkeleybop.io/kg-covid-19/)
+
 ## Knowledge Graph Hub concept
 
 A Knowledge Graph Hub (KG Hub) is framework to download and transform data to a central location for building knowledge graphs (KGs) from different combination of data sources, in an automated, YAML-driven way. The workflow constitutes of 3 steps,
@@ -48,13 +57,6 @@ The [KG-COVID-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
 - Less is more: for each data source, we ingest only the subset of data that is most relevant to the knowledge graph in question (here, it's KG-COVID-19)
 - We avoid ingesting data from a source that isn't authoritative for the data in question (e.g. we do not ingest protein interaction data from a drug database)
 - Each ingest should make an effort to add provenance data by adding a `provided_by` column for each node and edge in the output TSV file, populated with the source of each datum
-
-### Download KG-COVID-19 Knowledge Graph
-
-Our merged knowledge graph comprises of data from all available transforms and is available in one of the following serialization formats:
-- [RDF N-Triples](http://kg-hub.berkeleybop.io/kg-covid-19.nt.gz)
-- [KGX TSV](http://kg-hub.berkeleybop.io/kg-covid-19.tar.gz)
-  - See [here](https://github.com/NCATS-Tangerine/kgx/blob/master/data-preparation.md) for a description of the KGX TSV format
 
 ## Querying the graph
 
