@@ -58,7 +58,7 @@ Our merged knowledge graph comprises of data from all available transforms and i
 
 ## Querying the graph
 
-A SPARQL endpoint for the merged knowledge graph is available [here](http://kg-hub-rdf.berkeleybop.io/blazegraph/#query). For a better experience, consider using https://yasgui.triply.cc/ for your querying needs. If you are not sure where to start, here are
+A SPARQL endpoint for the merged knowledge graph is available [here](http://kg-hub-rdf.berkeleybop.io/blazegraph/#query). For a better experience, consider using https://yasgui.triply.cc/ for your querying needs (for yasgui, set http://kg-hub-rdf.berkeleybop.io/blazegraph/sparql as your SPARQL endpoint). If you are not sure where to start, here are
 some example SPARQL queries: https://github.com/Knowledge-Graph-Hub/kg-covid-19/tree/master/queries/sparql
 
 ### Summary of the data
