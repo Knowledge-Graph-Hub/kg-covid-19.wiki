@@ -56,6 +56,9 @@ The [KG-COVID-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
     python run.py merge
 ```
 
+### Jupyter notebook
+We have also prepared a [Jupyter notebook](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/example-KG-COVID-19-usage.ipynb) demonstrating how to run the pipeline to generate a KG, and also how to use other tooling such as graph sampling for generating holdouts, and graph querying. 
+
 ### A few organizing principles used for data ingest
 
 - UniProtKB identifiers are used for genes and proteins, where possible
