@@ -79,11 +79,6 @@ A detailed, up-to-date summary of data in KG-COVID-19 is available [here](http:/
 
 An interactive dashboard to explore these stats is available [here](https://knowledge-graph-hub.github.io/kg-covid-19-dashboard/).
 
-A schematic qualitative summary of data in our graph is given below,
-
-![](https://github.com/Knowledge-Graph-Hub/kg-covid-19/blob/master/documentation/kg-covid-19%20data%20summary.pptx.png?raw=true)
-
-
 ## How to Contribute
 
 - [Here](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki/How-to-help) is a more detailed description, and instructions on how to help us with our KG-COVID-19 effort.
