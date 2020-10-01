@@ -23,6 +23,8 @@ A Knowledge Graph Hub (KG Hub) is framework to download and transform data to a 
 
 To facilitate interoperability of datasets, [Biolink categories](https://biolink.github.io/biolink-model/docs/category.html) are added to nodes and [Biolink association types](https://biolink.github.io/biolink-model/docs/Association) are added to edges during transformation. 
 
+A more thorough explanation of the KG-hub concept is [here](https://knowledge-graph-hub.github.io/). 
+
 ## KG-COVID-19 project
 
 The [KG-COVID-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project is the first instantiation of such a KG Hub. Thus, KG-COVID-19 is a framework, that follows design patterns of the KG Hub, to download and transform COVID-19/SARS-COV-2 related datasets and emit a knowledge graph that can then be used for machine learning or others uses, to produce actionable knowledge. 
