@@ -77,7 +77,7 @@ some example SPARQL queries: https://github.com/Knowledge-Graph-Hub/kg-covid-19/
 
 ### Summary of the data
 
-A detailed, up-to-date summary of data in KG-COVID-19 is available [here](http://kg-hub.berkeleybop.io/merged_graph_stats.yaml), with contents of the knowledge graph broken down by Biolink categories and Biolink association types for nodes and edges, respectively.
+A detailed, up-to-date summary of data in KG-COVID-19 is available [here](https://kg-hub.berkeleybop.io/kg-covid-19/current/stats/merged_graph_stats.yaml), with contents of the knowledge graph broken down by Biolink categories and Biolink association types for nodes and edges, respectively.
 
 An interactive dashboard to explore these stats is available [here](https://knowledge-graph-hub.github.io/kg-covid-19-dashboard/).
 
