@@ -46,8 +46,8 @@ The [KG-COVID-19](https://github.com/Knowledge-Graph-Hub/kg-covid-19/) project i
 ```sh
     git clone https://github.com/Knowledge-Graph-Hub/kg-covid-19
     cd kg-covid-19
-    pip install -r requirements.txt
-    python setup.py install
+    python3 -m venv venv && source venv/bin/activate # optional
+    pip install .
 ```
 
 ### Running the pipeline
